@@ -57,10 +57,16 @@ The easing package's latest APIs are newer than its npm release, so this project
 
 ## Deployment
 
-[`.github/workflows/pages.yml`](.github/workflows/pages.yml) checks pushes to
-`main` and can be dispatched manually by a maintainer. It uploads the Vite
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml) checks `main` after
+pushes and manual runs started by maintainers on `main`. It uploads the Vite
 production build and deploys the public site through GitHub Pages using actions
 pinned by commit SHA.
+
+Keep pull request checks local with `npm run check`. In the repository's
+**Settings → Actions → General**, keep **Require approval for all external
+contributors** enabled so workflows proposed in fork pull requests require
+maintainer approval. Keep workflow triggers limited to maintainer-controlled
+events.
 
 The public deployment is available at
 [bluehexagons.github.io/easing-sandbox](https://bluehexagons.github.io/easing-sandbox/).
