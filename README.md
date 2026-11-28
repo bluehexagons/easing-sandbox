@@ -57,7 +57,10 @@ The easing package's latest APIs are newer than its npm release, so this project
 
 ## Deployment
 
-[`.github/workflows/pages.yml`](.github/workflows/pages.yml) checks every pull request and push to `main`. On `main`, it uploads the Vite production build and deploys it through GitHub Pages using actions pinned by commit SHA.
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml) checks pushes to
+`main` and can be dispatched manually by a maintainer. It uploads the Vite
+production build and deploys the public site through GitHub Pages using actions
+pinned by commit SHA.
 
 The public deployment is available at
 [bluehexagons.github.io/easing-sandbox](https://bluehexagons.github.io/easing-sandbox/).

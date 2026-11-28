@@ -3,7 +3,6 @@ name: Test and deploy Pages
 on:
   push:
     branches: [main]
-  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -34,14 +33,13 @@ jobs:
         run: npm run check
 
       - name: Upload Pages artifact
-        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist
 
   deploy:
     name: Deploy
-    if: github.event_name != 'pull_request' && github.repository_visibility == 'public'
+    if: github.repository_visibility == 'public'
     needs: build
     runs-on: ubuntu-latest
     permissions:
