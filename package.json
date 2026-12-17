@@ -15,7 +15,7 @@
     "check": "npm run typecheck && npm run lint && npm run format:check && vite build"
   },
   "dependencies": {
-    "@bluehexagons/easing": "https://codeload.github.com/bluehexagons/easing/tar.gz/bd78d32d9bbbe0064cc9fb5680705ad8811672b9"
+    "@bluehexagons/easing": "https://codeload.github.com/bluehexagons/easing/tar.gz/refs/tags/v0.6.0"
   },
   "devDependencies": {
     "oxfmt": "^0.83.0",
