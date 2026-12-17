@@ -53,7 +53,8 @@ Run all local checks and create the production bundle with:
 npm run check
 ```
 
-The easing package's latest APIs are newer than its npm release, so this project pins an archive for an exact commit from its GitHub repository.
+The latest Easing release is ahead of the npm registry. This project pins the
+GitHub release archive and verifies its integrity through the npm lockfile.
 
 ## Deployment
 
